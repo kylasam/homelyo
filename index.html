@@ -1471,6 +1471,13 @@ img {
             <span>🏠</span>
             <span>Premium Co-Living in Berlin</span>
         </div>
+        <div style="display: block; margin-bottom: 26px;">
+            <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, rgba(0,217,165,0.2) 0%, rgba(5,150,105,0.16) 100%); border: 2px solid rgba(0,217,165,0.65); padding: 10px 22px; border-radius: 50px; font-size: 14px; font-weight: 700; color: #00D9A5; box-shadow: 0 6px 24px rgba(0,217,165,0.22); flex-wrap: wrap; justify-content: center;">
+                <span>🟢 AVAILABLE NOW:</span>
+                <span style="color: #ffffff;">Room KE2 (Private Balcony Suite, ~24 m²) • €649/mo All-Inclusive</span>
+                <a href="https://www.homelyo.eu/bookings" target="_blank" rel="noopener noreferrer" style="background: #00D9A5; color: #121220; padding: 4px 14px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 13px;">Book Today →</a>
+            </div>
+        </div>
         <h1 class="hero-title">Your Perfect Home Awaits</h1>
         <p class="hero-subtitle">Experience modern living in the heart of Berlin Lichtenrade with fully furnished rooms and premium amenities</p>
         <div class="hero-cta">
@@ -1650,15 +1657,15 @@ img {
 
         <!-- Room Selector -->
         <div class="room-selector">
-            <div class="room-select-card active" data-room="KE1" onclick="selectRoom('KE1')">
+            <div class="room-select-card" data-room="KE1" onclick="selectRoom('KE1')">
                 <h3>KE1</h3>
                 <p>€639/month</p>
                 <div class="room-avail-tag" id="availTag-KE1">Next: May 1, 2027</div>
             </div>
-            <div class="room-select-card" data-room="KE2" onclick="selectRoom('KE2')">
+            <div class="room-select-card active" data-room="KE2" onclick="selectRoom('KE2')">
                 <h3>KE2</h3>
                 <p>€649/month</p>
-                <div class="room-avail-tag" id="availTag-KE2">Next: Feb 1, 2027</div>
+                <div class="room-avail-tag avail-soon" id="availTag-KE2">Available Now!</div>
             </div>
             <div class="room-select-card" data-room="KE3" onclick="selectRoom('KE3')">
                 <h3>KE3</h3>
@@ -1765,7 +1772,7 @@ img {
             <!-- Room KE2 -->
             <div class="room-card">
                 <div class="carousel-container">
-                    <div class="room-badge">PREMIUM</div>
+                    <div class="room-badge" style="background: linear-gradient(135deg, #00D9A5 0%, #059669 100%); color: #0f172a; box-shadow: 0 5px 20px rgba(0, 217, 165, 0.5);">🟢 AVAILABLE NOW</div>
                     <div class="carousel-track" id="carousel-ke2">
                         <div class="carousel-slide"><img loading="lazy" decoding="async" src="assests/home_photos/KE2/bedroom1.JPG" alt="KE2 Room" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/KE2/bedroom1.JPG'"></div>
                         <div class="carousel-slide"><img loading="lazy" decoding="async" src="assests/home_photos/KE2/balcony.JPG" alt="KE2 Balcony" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/KE2/balcony.JPG'"></div>
@@ -1803,7 +1810,11 @@ img {
                         <img loading="lazy" decoding="async" src="assests/home_photos/FLOOR_MAP/Floor_map.png" alt="Floor Map" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/FLOOR_MAP/Floor_map.png'">
                         <img loading="lazy" decoding="async" src="assests/home_photos/HALL/1000067787.jpg" alt="Hall" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/HALL/1000067787.jpg'">
                     </div>
-                    <a href="https://www.homelyo.eu/bookings" class="room-link" target="_blank" rel="noopener noreferrer">View Details & Book →</a>
+                    <div style="margin: 12px 0 16px; padding: 10px 14px; border-radius: 12px; background: rgba(0,217,165,0.12); border: 1px solid rgba(0,217,165,0.4); font-size: 13px; color: #00D9A5; font-weight: 600;">✨ Ready for Immediate Move-In • €0 Platform Fees Direct • Anmeldung Included</div>
+                    <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap;">
+                        <a href="https://www.homelyo.eu/bookings" class="room-link" target="_blank" rel="noopener noreferrer">Book KE2 Now →</a>
+                        <a href="https://www.homelyo.eu/ke2" class="room-link" target="_blank" rel="noopener noreferrer" style="color: #00D9A5;">Room KE2 Tour →</a>
+                    </div>
 </div>
             </div>
 
@@ -2055,7 +2066,7 @@ document.querySelectorAll('.room-card, .stat-item, .location-item, .amenity-card
 });
 
 // Availability System
-let selectedRoom = 'KE1';
+let selectedRoom = 'KE2';
 const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const fullMonthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -2081,7 +2092,7 @@ function parseDate(dateInput) {
 // Synchronous default room availability (instantly reactive without waiting for network)
 let roomAvailability = {
     'KE1': parseDate('2027-05-01'),
-    'KE2': parseDate('2027-02-01'),
+    'KE2': parseDate('2026-12-01'),
     'KE3': parseDate('2027-04-01'),
     'KE4': parseDate('2027-08-01')
 };
@@ -2112,11 +2123,16 @@ function updateRoomSummary() {
         const tagEl = document.getElementById(`availTag-${r}`);
         if (tagEl && roomAvailability[r]) {
             const rDate = parseDate(roomAvailability[r]);
-            tagEl.textContent = `Next: ${monthNames[rDate.getMonth()]} 1, ${rDate.getFullYear()}`;
-            if (rDate <= new Date(currentBaseYear, 11, 31)) {
+            if (rDate <= startOfCurrentMonth) {
+                tagEl.textContent = 'Available Now!';
                 tagEl.classList.add('avail-soon');
             } else {
-                tagEl.classList.remove('avail-soon');
+                tagEl.textContent = `Next: ${monthNames[rDate.getMonth()]} 1, ${rDate.getFullYear()}`;
+                if (rDate <= new Date(currentBaseYear, 11, 31)) {
+                    tagEl.classList.add('avail-soon');
+                } else {
+                    tagEl.classList.remove('avail-soon');
+                }
             }
         }
     });
@@ -2154,14 +2170,14 @@ function updateRoomSummary() {
             </div>
         `;
     } 
-    // Condition 2: Viewing the EXACT year the room transitions to free (e.g. 2027 for KE1, KE2, KE3, KE4)
+    // Condition 2: Viewing the EXACT year the room transitions to free (e.g. 2027 for KE1, KE3, KE4; 2026 for KE2)
     else if (currentViewYear === freeYear) {
         if (freeDate <= startOfCurrentMonth) {
             html = `
                 <div class="summary-card reactive-pulse">
                     <div class="summary-left">
                         <span class="summary-room-tag">Room ${selectedRoom} • ${currentViewYear}</span>
-                        <span class="summary-status-text">✨ <strong>Ready for Immediate Move-in!</strong></span>
+                        <span class="summary-status-text">✨ <strong>Ready for Immediate Move-in! (Available Now)</strong></span>
                     </div>
                     <div class="summary-right">
                         <span class="summary-free-badge">🌿 Move-in from: <strong>${formatDateDisplay(freeDate)}</strong></span>
