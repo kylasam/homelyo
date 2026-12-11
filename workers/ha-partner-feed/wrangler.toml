@@ -1,0 +1,8 @@
+name = "homelyo-ha-partner-feed"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Configure secrets before deploying with `wrangler deploy`:
+#   wrangler secret put HA_FEED_TOKEN
+#   wrangler secret put HA_WEBHOOK_TOKEN
+#   wrangler secret put N8N_HA_WEBHOOK_URL

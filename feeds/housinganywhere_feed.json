@@ -1,0 +1,259 @@
+[
+  {
+    "listingReference": "homelyo-ke1",
+    "type": "apartment",
+    "kind": "private_room",
+    "description": "Bright, fully furnished 21 m² private master bedroom in a calm 4-room shared apartment at Lichtenrader Damm 80, Berlin-Lichtenrade (2. OG). All bills included (heating, electricity, water, high-speed Wi-Fi 6), official Anmeldung (Wohnungsgeberbestätigung) provided, modern renovated bathroom, fully equipped shared kitchen, and direct S-Bahn S2 connection to Potsdamer Platz / Friedrichstraße.",
+    "address": "Lichtenrader Damm 80, 12305 Berlin, Germany",
+    "alias": "lichtenrader_damm_80_ke1",
+    "pricingType": "flat",
+    "flatPrice": 63900,
+    "currencyCode": "EUR",
+    "blockedPeriods": [
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2027-04-30"
+      }
+    ],
+    "costs": {
+      "security-deposit": {
+        "value": 100000,
+        "payableBy": "tenant",
+        "payableAt": "move-in",
+        "required": true,
+        "refundable": true,
+        "isEstimated": false
+      },
+      "other-additional-costs": {
+        "value": 7000,
+        "payableBy": "tenant",
+        "payableAt": "move-out",
+        "required": true,
+        "refundable": false,
+        "isEstimated": false
+      }
+    },
+    "minimumStayMonths": 3,
+    "maximumStayMonths": 12,
+    "facilities": {
+      "bedroomSize": 21,
+      "totalSize": 96,
+      "bedroomCount": 4,
+      "bedroomLock": true,
+      "bedroomFurnished": true,
+      "registrationPossible": true,
+      "wifi": true,
+      "internet": true,
+      "bed": true,
+      "closet": true,
+      "desk": true,
+      "washingMachine": true,
+      "kitchen": "shared",
+      "bathroom": "shared_w_both",
+      "toilet": "shared",
+      "balconyTerrace": "shared",
+      "animalAllowed": "discussable"
+    },
+    "images": [
+      "https://www.homelyo.eu/assests/home_photos/KE1/IMG_4349.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KE1/IMG_4350.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KE1/IMG_4351.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KITCHEN/IMG_5847.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6614.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6621.jpg",
+      "https://www.homelyo.eu/assests/home_photos/HALL/1000067787.jpg"
+    ]
+  },
+  {
+    "listingReference": "homelyo-ke2",
+    "type": "apartment",
+    "kind": "private_room",
+    "description": "Largest, sunlit 24 m² private suite with its own private garden-view balcony in a peaceful 4-room shared apartment at Lichtenrader Damm 80, Berlin-Lichtenrade (2. OG). Fully furnished with bed, sofa, desk, wardrobe, and blinds. All bills included (heating, electricity, water, high-speed Wi-Fi 6), official Anmeldung (Wohnungsgeberbestätigung) provided, and direct S2 S-Bahn access to central Berlin.",
+    "address": "Lichtenrader Damm 80, 12305 Berlin, Germany",
+    "alias": "lichtenrader_damm_80_ke2",
+    "pricingType": "flat",
+    "flatPrice": 64900,
+    "currencyCode": "EUR",
+    "blockedPeriods": [
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2027-03-31"
+      }
+    ],
+    "costs": {
+      "security-deposit": {
+        "value": 100000,
+        "payableBy": "tenant",
+        "payableAt": "move-in",
+        "required": true,
+        "refundable": true,
+        "isEstimated": false
+      },
+      "other-additional-costs": {
+        "value": 7000,
+        "payableBy": "tenant",
+        "payableAt": "move-out",
+        "required": true,
+        "refundable": false,
+        "isEstimated": false
+      }
+    },
+    "minimumStayMonths": 3,
+    "maximumStayMonths": 12,
+    "facilities": {
+      "bedroomSize": 24,
+      "totalSize": 96,
+      "bedroomCount": 4,
+      "bedroomLock": true,
+      "bedroomFurnished": true,
+      "registrationPossible": true,
+      "wifi": true,
+      "internet": true,
+      "bed": true,
+      "closet": true,
+      "desk": true,
+      "washingMachine": true,
+      "kitchen": "shared",
+      "bathroom": "shared_w_both",
+      "toilet": "shared",
+      "balconyTerrace": "private",
+      "animalAllowed": "discussable"
+    },
+    "images": [
+      "https://www.homelyo.eu/assests/home_photos/KE2/bedroom1.JPG",
+      "https://www.homelyo.eu/assests/home_photos/KE2/balcony.JPG",
+      "https://www.homelyo.eu/assests/home_photos/KE2/bedroom1_2.JPG",
+      "https://www.homelyo.eu/assests/home_photos/KE2/bedroom1_3.JPG",
+      "https://www.homelyo.eu/assests/home_photos/KE2/IMG_5832.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KITCHEN/IMG_5847.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6614.jpg"
+    ]
+  },
+  {
+    "listingReference": "homelyo-ke3",
+    "type": "apartment",
+    "kind": "private_room",
+    "description": "Quiet, fully furnished 12 m² private bedroom overlooking the green courtyard in a 4-room shared apartment at Lichtenrader Damm 80, Berlin-Lichtenrade (2. OG). All bills included (heating, electricity, water, high-speed Wi-Fi 6), official Anmeldung (Wohnungsgeberbestätigung) included, renovated shared shower room, equipped kitchen, and supermarkets/S-Bahn S2 minutes away.",
+    "address": "Lichtenrader Damm 80, 12305 Berlin, Germany",
+    "alias": "lichtenrader_damm_80_ke3",
+    "pricingType": "flat",
+    "flatPrice": 62900,
+    "currencyCode": "EUR",
+    "blockedPeriods": [
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2027-03-31"
+      }
+    ],
+    "costs": {
+      "security-deposit": {
+        "value": 100000,
+        "payableBy": "tenant",
+        "payableAt": "move-in",
+        "required": true,
+        "refundable": true,
+        "isEstimated": false
+      },
+      "other-additional-costs": {
+        "value": 7000,
+        "payableBy": "tenant",
+        "payableAt": "move-out",
+        "required": true,
+        "refundable": false,
+        "isEstimated": false
+      }
+    },
+    "minimumStayMonths": 3,
+    "maximumStayMonths": 12,
+    "facilities": {
+      "bedroomSize": 12,
+      "totalSize": 96,
+      "bedroomCount": 4,
+      "bedroomLock": true,
+      "bedroomFurnished": true,
+      "registrationPossible": true,
+      "wifi": true,
+      "internet": true,
+      "bed": true,
+      "closet": true,
+      "desk": true,
+      "washingMachine": true,
+      "kitchen": "shared",
+      "bathroom": "shared_w_both",
+      "toilet": "shared",
+      "balconyTerrace": "shared",
+      "animalAllowed": "discussable"
+    },
+    "images": [
+      "https://www.homelyo.eu/assests/home_photos/KE3/IMG_5797.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KE3/IMG_5799.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KE3/IMG_5800.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KE3/IMG_5802.jpg",
+      "https://www.homelyo.eu/assests/home_photos/KITCHEN/IMG_5847.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6614.jpg"
+    ]
+  },
+  {
+    "listingReference": "homelyo-ke4",
+    "type": "apartment",
+    "kind": "private_room",
+    "description": "Cozy, well-equipped 11 m² private furnished bedroom in a friendly 4-room shared apartment at Lichtenrader Damm 80, Berlin-Lichtenrade (2. OG). All bills included (heating, electricity, water, high-speed Wi-Fi 6), official Anmeldung (Wohnungsgeberbestätigung) included, modern shared kitchen & bathroom, and fast S2 S-Bahn commute to central Berlin.",
+    "address": "Lichtenrader Damm 80, 12305 Berlin, Germany",
+    "alias": "lichtenrader_damm_80_ke4",
+    "pricingType": "flat",
+    "flatPrice": 58900,
+    "currencyCode": "EUR",
+    "blockedPeriods": [
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2027-07-31"
+      }
+    ],
+    "costs": {
+      "security-deposit": {
+        "value": 100000,
+        "payableBy": "tenant",
+        "payableAt": "move-in",
+        "required": true,
+        "refundable": true,
+        "isEstimated": false
+      },
+      "other-additional-costs": {
+        "value": 7000,
+        "payableBy": "tenant",
+        "payableAt": "move-out",
+        "required": true,
+        "refundable": false,
+        "isEstimated": false
+      }
+    },
+    "minimumStayMonths": 3,
+    "maximumStayMonths": 12,
+    "facilities": {
+      "bedroomSize": 11,
+      "totalSize": 96,
+      "bedroomCount": 4,
+      "bedroomLock": true,
+      "bedroomFurnished": true,
+      "registrationPossible": true,
+      "wifi": true,
+      "internet": true,
+      "bed": true,
+      "closet": true,
+      "desk": true,
+      "washingMachine": true,
+      "kitchen": "shared",
+      "bathroom": "shared_w_both",
+      "toilet": "shared",
+      "balconyTerrace": "shared",
+      "animalAllowed": "discussable"
+    },
+    "images": [
+      "https://www.homelyo.eu/assests/home_photos/KE4/IMG_4205.JPG",
+      "https://www.homelyo.eu/assests/home_photos/KITCHEN/IMG_5847.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6614.jpg",
+      "https://www.homelyo.eu/assests/home_photos/BAD/IMG_6621.jpg",
+      "https://www.homelyo.eu/assests/home_photos/HALL/1000067787.jpg"
+    ]
+  }
+]

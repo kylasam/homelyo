@@ -5,6 +5,8 @@ backup/
 !manifest.json
 !composer.json
 !docs/*.json
+!feeds/housinganywhere_feed.json
+!config/ical_sources.json
 *.docx
 !template_contract.docx
 contracts_generated/

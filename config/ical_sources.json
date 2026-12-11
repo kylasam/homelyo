@@ -1,0 +1,7 @@
+{
+  "_comment": "Optional inbound iCal (.ics) export URLs from HousingAnywhere or Wunderflats per room. Paste each room's export URL here so sync_availability_and_ha_feed.py merges external bookings automatically.",
+  "KE1": [],
+  "KE2": [],
+  "KE3": [],
+  "KE4": []
+}
