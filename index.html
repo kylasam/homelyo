@@ -1472,10 +1472,10 @@ img {
             <span>Premium Co-Living in Berlin</span>
         </div>
         <div style="display: block; margin-bottom: 26px;">
-            <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, rgba(0,217,165,0.2) 0%, rgba(5,150,105,0.16) 100%); border: 2px solid rgba(0,217,165,0.65); padding: 10px 22px; border-radius: 50px; font-size: 14px; font-weight: 700; color: #00D9A5; box-shadow: 0 6px 24px rgba(0,217,165,0.22); flex-wrap: wrap; justify-content: center;">
-                <span>🟢 AVAILABLE NOW:</span>
-                <span style="color: #ffffff;">Room KE2 (Private Balcony Suite, ~24 m²) • €649/mo All-Inclusive</span>
-                <a href="https://www.homelyo.eu/bookings" target="_blank" rel="noopener noreferrer" style="background: #00D9A5; color: #121220; padding: 4px 14px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 13px;">Book Today →</a>
+            <div style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, rgba(255,180,0,0.16) 0%, rgba(255,90,95,0.12) 100%); border: 2px solid rgba(255,180,0,0.55); padding: 10px 22px; border-radius: 50px; font-size: 14px; font-weight: 700; color: #FFB400; box-shadow: 0 6px 24px rgba(255,180,0,0.16); flex-wrap: wrap; justify-content: center;">
+                <span>📅 NEXT OPENINGS (APR 1, 2027):</span>
+                <span style="color: #ffffff;">Room KE2 (Balcony Suite, ~24 m²) &amp; Room KE3 (Garden View)</span>
+                <a href="https://www.homelyo.eu/bookings" target="_blank" rel="noopener noreferrer" style="background: #FFB400; color: #121220; padding: 4px 14px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 13px;">Pre-Reserve →</a>
             </div>
         </div>
         <h1 class="hero-title">Your Perfect Home Awaits</h1>
@@ -1665,7 +1665,7 @@ img {
             <div class="room-select-card active" data-room="KE2" onclick="selectRoom('KE2')">
                 <h3>KE2</h3>
                 <p>€649/month</p>
-                <div class="room-avail-tag avail-soon" id="availTag-KE2">Available Now!</div>
+                <div class="room-avail-tag" id="availTag-KE2">Next: Apr 1, 2027</div>
             </div>
             <div class="room-select-card" data-room="KE3" onclick="selectRoom('KE3')">
                 <h3>KE3</h3>
@@ -1772,7 +1772,7 @@ img {
             <!-- Room KE2 -->
             <div class="room-card">
                 <div class="carousel-container">
-                    <div class="room-badge" style="background: linear-gradient(135deg, #00D9A5 0%, #059669 100%); color: #0f172a; box-shadow: 0 5px 20px rgba(0, 217, 165, 0.5);">🟢 AVAILABLE NOW</div>
+                    <div class="room-badge">PREMIUM</div>
                     <div class="carousel-track" id="carousel-ke2">
                         <div class="carousel-slide"><img loading="lazy" decoding="async" src="assests/home_photos/KE2/bedroom1.JPG" alt="KE2 Room" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/KE2/bedroom1.JPG'"></div>
                         <div class="carousel-slide"><img loading="lazy" decoding="async" src="assests/home_photos/KE2/balcony.JPG" alt="KE2 Balcony" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/KE2/balcony.JPG'"></div>
@@ -1810,9 +1810,9 @@ img {
                         <img loading="lazy" decoding="async" src="assests/home_photos/FLOOR_MAP/Floor_map.png" alt="Floor Map" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/FLOOR_MAP/Floor_map.png'">
                         <img loading="lazy" decoding="async" src="assests/home_photos/HALL/1000067787.jpg" alt="Hall" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/kylasam/homelyo/main/assests/home_photos/HALL/1000067787.jpg'">
                     </div>
-                    <div style="margin: 12px 0 16px; padding: 10px 14px; border-radius: 12px; background: rgba(0,217,165,0.12); border: 1px solid rgba(0,217,165,0.4); font-size: 13px; color: #00D9A5; font-weight: 600;">✨ Ready for Immediate Move-In • €0 Platform Fees Direct • Anmeldung Included</div>
+                    <div style="margin: 12px 0 16px; padding: 10px 14px; border-radius: 12px; background: rgba(255,180,0,0.12); border: 1px solid rgba(255,180,0,0.4); font-size: 13px; color: #FFB400; font-weight: 600;">📅 Next Available: April 1, 2027 • €0 Platform Fees Direct • Anmeldung Included</div>
                     <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap;">
-                        <a href="https://www.homelyo.eu/bookings" class="room-link" target="_blank" rel="noopener noreferrer">Book KE2 Now →</a>
+                        <a href="https://www.homelyo.eu/bookings" class="room-link" target="_blank" rel="noopener noreferrer">Pre-Reserve KE2 →</a>
                         <a href="https://www.homelyo.eu/ke2" class="room-link" target="_blank" rel="noopener noreferrer" style="color: #00D9A5;">Room KE2 Tour →</a>
                     </div>
 </div>
@@ -2092,7 +2092,7 @@ function parseDate(dateInput) {
 // Synchronous default room availability (instantly reactive without waiting for network)
 let roomAvailability = {
     'KE1': parseDate('2027-05-01'),
-    'KE2': parseDate('2026-12-01'),
+    'KE2': parseDate('2027-04-01'),
     'KE3': parseDate('2027-04-01'),
     'KE4': parseDate('2027-08-01')
 };
