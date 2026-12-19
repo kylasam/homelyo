@@ -20,10 +20,13 @@
 
   var style = document.createElement('style');
   style.textContent =
-    '#homelyo-whatsapp{position:fixed;right:16px;bottom:16px;z-index:9999;background:#25D366;color:#fff;' +
-    'font:600 15px system-ui,sans-serif;padding:12px 18px;border:0;border-radius:999px;cursor:pointer;' +
-    'box-shadow:0 4px 16px rgba(0,0,0,.25)}' +
-    '#homelyo-wa-panel{position:fixed;right:16px;bottom:72px;z-index:10000;width:min(340px,calc(100vw - 32px));' +
+    '#homelyo-whatsapp{position:fixed;right:18px;bottom:18px;z-index:9999;width:62px;height:62px;' +
+    'display:grid;place-items:center;background:#25D366;color:#fff;border:0;border-radius:50%;cursor:pointer;' +
+    'box-shadow:0 6px 20px rgba(0,0,0,.28);transition:transform .18s ease,box-shadow .18s ease}' +
+    '#homelyo-whatsapp:hover,#homelyo-whatsapp:focus-visible{transform:translateY(-2px) scale(1.04);' +
+    'box-shadow:0 9px 24px rgba(0,0,0,.32);outline:3px solid rgba(37,211,102,.35);outline-offset:2px}' +
+    '#homelyo-whatsapp svg{width:36px;height:36px;display:block;pointer-events:none}' +
+    '#homelyo-wa-panel{position:fixed;right:16px;bottom:92px;z-index:10000;width:min(340px,calc(100vw - 32px));' +
     'background:#fff;color:#17212b;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.28);overflow:hidden;' +
     'font:15px/1.45 system-ui,sans-serif;display:none}' +
     '#homelyo-wa-panel.open{display:block}' +
@@ -48,8 +51,11 @@
   var button = document.createElement('button');
   button.id = 'homelyo-whatsapp';
   button.type = 'button';
-  button.textContent = 'WhatsApp enquiry';
+  button.innerHTML =
+    '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">' +
+    '<path fill="currentColor" d="M16.1 3.2c-7 0-12.7 5.7-12.7 12.7 0 2.5.7 4.8 2 6.9L3.3 29l6.4-2c1.9 1.1 4.1 1.7 6.4 1.7 7 0 12.7-5.7 12.7-12.8S23.1 3.2 16.1 3.2Zm0 23.2c-2 0-4-.6-5.7-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.1-1.8-1.7-3.8-1.7-5.8C5.4 9.9 10.2 5.1 16.1 5.1s10.7 4.8 10.7 10.8-4.8 10.5-10.7 10.5Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.4.2-.7.1-3-1.5-5-2.7-6.9-6-.5-.9 1-1.7 1.5-2.8.1-.2 0-.5-.1-.7l-1-2.4c-.3-.7-.5-.6-.7-.6h-.6c-.2 0-.5.1-.8.4-.9.9-1.2 2.2-.3 4.3 1.5 3.6 3.4 5.8 6.5 7.6 2.6 1.5 3.6 1.7 4.9 1.4.8-.2 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>';
   button.setAttribute('aria-label', 'Start a WhatsApp room enquiry');
+  button.title = 'WhatsApp enquiry';
   button.setAttribute('aria-expanded', 'false');
 
   var panel = document.createElement('section');
