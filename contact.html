@@ -352,9 +352,10 @@ img {
         </div>
         <div class="hero-card">
             <div class="section-title" style="font-size: 26px; margin-bottom: 12px;">Your quickest routes to us</div>
-            <div class="section-subtitle">Pick the channel that fits your style — email, phone, or chat.</div>
+            <div class="section-subtitle">Pick the channel that fits your style — email, WhatsApp, or chat.</div>
             <div class="motion-strip">
                 <a class="motion-pill" href="mailto:support@homelyo.eu">📧 support@homelyo.eu</a>
+                <a class="motion-pill" href="https://wa.me/4915124905750?text=Hello%20Homelyo%2C%20I%20am%20interested%20in%20a%20room%20in%20Berlin%20Lichtenrade.%20Could%20you%20please%20share%20availability%3F" target="_blank" rel="noopener">💬 WhatsApp us</a>
                 <div class="motion-pill">💬 Chat with Sara</div>
             </div>
         </div>
@@ -373,6 +374,11 @@ img {
                 <div class="contact-title">Email</div>
                 <div class="contact-text">For bookings, questions, and help with documents.</div>
                 <a class="contact-action" href="mailto:support@homelyo.eu">📧 support@homelyo.eu</a>
+            </div>
+            <div class="contact-card">
+                <div class="contact-title">WhatsApp</div>
+                <div class="contact-text">Fastest for room availability and move-in questions.</div>
+                <a class="contact-action" href="https://wa.me/4915124905750?text=Hello%20Homelyo%2C%20I%20am%20interested%20in%20a%20room%20in%20Berlin%20Lichtenrade.%20Could%20you%20please%20share%20availability%3F" target="_blank" rel="noopener">💬 Message on WhatsApp</a>
             </div>
             <div class="contact-card">
                 <div class="contact-title">Chat</div>
@@ -442,6 +448,12 @@ img {
                     <textarea id="inq_message" required rows="4" placeholder="Tell us about yourself, your planned move-in date, length of stay, or questions..." style="width: 100%; padding: 12px 14px; border-radius: 12px; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); color: #fff; font-size: 14px; outline: none; resize: vertical; transition: border-color 0.2s;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border-color)'"></textarea>
                 </div>
 
+                <fieldset style="border:1px solid var(--border-color); border-radius:12px; padding:14px; margin:0 0 18px;">
+                    <legend style="font-size:13px; font-weight:600; color:#fff; padding:0 6px;">How should we send this inquiry?</legend>
+                    <label style="display:inline-flex; gap:8px; align-items:center; margin-right:22px; cursor:pointer;"><input type="radio" name="inq_channel" value="email" checked onchange="document.getElementById('inq_email').required=true"> 📧 Email</label>
+                    <label style="display:inline-flex; gap:8px; align-items:center; cursor:pointer;"><input type="radio" name="inq_channel" value="whatsapp" onchange="document.getElementById('inq_email').required=false"> 💬 WhatsApp</label>
+                </fieldset>
+
                 <div style="display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap;">
                     <div style="font-size: 12px; color: var(--text-gray);">
                         🔒 Your inquiry goes directly to the Homelyo operations team.
@@ -468,6 +480,17 @@ function submitHomelyoInquiry(e) {
     const room = document.getElementById('inq_room').value;
     const subject = document.getElementById('inq_subject').value.trim() || 'New Website Contact Form Inquiry';
     const message = document.getElementById('inq_message').value.trim();
+    const channel = document.querySelector('input[name="inq_channel"]:checked')?.value || 'email';
+    if (channel === 'whatsapp') {
+        const text = `Hello Homelyo, I would like to send an inquiry.\n\nName: ${name}\nEmail: ${email || 'Not provided'}\nPhone / WhatsApp: ${phone || 'Not provided'}\nRoom: ${room}\nSubject: ${subject}\nMessage: ${message}`;
+        window.open('https://wa.me/4915124905750?text=' + encodeURIComponent(text), '_blank', 'noopener');
+        banner.style.display = 'block';
+        banner.style.background = 'rgba(37, 211, 102, 0.15)';
+        banner.style.border = '1px solid #25D366';
+        banner.style.color = '#25D366';
+        banner.textContent = 'WhatsApp opened with your inquiry filled in — just press Send there.';
+        return;
+    }
 
     btn.disabled = true;
     btn.innerHTML = '<span>Logging inquiry...</span> <span>⏳</span>';
