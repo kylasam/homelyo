@@ -399,14 +399,14 @@ img {
     </div>
 </section>
 
-<!-- Interactive Inquiries & Contact Form Section (Wired to ClickUp) -->
+<!-- Interactive Inquiries & Contact Form Section -->
 <section class="section" id="inquiry-form-section" style="padding-top: 0;">
     <div class="container" style="max-width: 900px;">
         <div class="contact-card" style="padding: 36px 30px; border: 2px solid rgba(255, 90, 95, 0.4); background: rgba(35, 35, 55, 0.95); border-radius: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.4);">
             <div style="text-align: center; margin-bottom: 28px;">
                 <span class="hero-tag" style="display: inline-block; margin-bottom: 12px;">Direct Owner & Team Support</span>
                 <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3.5vw, 40px); margin-bottom: 8px;">Send an Inquiry</h2>
-                <p style="color: var(--text-gray); font-size: 15px;">Whether you have questions about move-in dates, rental terms, or booking a room, fill out the form below. Inquiries are directly tracked in our operations system.</p>
+                <p style="color: var(--text-gray); font-size: 15px;">Whether you have questions about move-in dates, rental terms, or booking a room, fill out the form below. Choose email or WhatsApp below and we will reply within 24 hours.</p>
             </div>
 
             <form id="homelyoContactForm" onsubmit="submitHomelyoInquiry(event)">
@@ -492,49 +492,13 @@ function submitHomelyoInquiry(e) {
         return;
     }
 
-    btn.disabled = true;
-    btn.innerHTML = '<span>Logging inquiry...</span> <span>⏳</span>';
-
-    const payload = {
-        name: `Inquiry: ${name} (${room})`,
-        description: `📬 Incoming inquiry from contact.html:\n\n• Sender Name: ${name}\n• Email: ${email}\n• Phone: ${phone || 'Not provided'}\n• Room Preference: ${room}\n• Subject: ${subject}\n• Message:\n${message}\n\n• Source: Website Contact Form\n• Property: Lichtenrader Damm 80, 12305 Berlin\n• Logged At: ${new Date().toISOString()}`,
-        priority: 2
-    };
-
-    // Direct ClickUp API List Task Dispatch
-    fetch('https://api.clickup.com/api/v2/list/1500350000002187/task', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json',
-            'Authorization': 'pk_308598557_9CP65EANIWJ0XHF9NUOFGMFUDCAMPPM5'
-        },
-        body: JSON.stringify(payload)
-    })
-    .then(res => {
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        return res.json();
-    })
-    .then(data => {
-        btn.disabled = false;
-        btn.innerHTML = '<span>Message Sent!</span> <span>✅</span>';
-        banner.style.display = 'block';
-        banner.style.background = 'rgba(0, 217, 165, 0.15)';
-        banner.style.border = '1px solid #00D9A5';
-        banner.style.color = '#00D9A5';
-        banner.innerHTML = `<strong>✨ Thank you, ${name}!</strong> Your inquiry has been submitted and tracked under ticket <code>#${data.id || 'CLICKUP'}</code>. Our team will review and reply within 24 hours.`;
-        document.getElementById('homelyoContactForm').reset();
-    })
-    .catch(err => {
-        console.warn('ClickUp API direct submit fallback:', err);
-        // Fallback notification & mailto bridge
-        btn.disabled = false;
-        btn.innerHTML = '<span>Send Message</span> <span>🚀</span>';
-        banner.style.display = 'block';
-        banner.style.background = 'rgba(255, 180, 0, 0.15)';
-        banner.style.border = '1px solid #FFB400';
-        banner.style.color = '#FFB400';
-        banner.innerHTML = `Thanks ${name}! Your inquiry was prepared. <a href="mailto:support@homelyo.eu?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}" style="color:#fff; text-decoration:underline; font-weight:700;">Click here to confirm dispatch to support@homelyo.eu</a>.`;
-    });
+    const body = `Hello Homelyo, I would like to send an inquiry.\n\nName: ${name}\nEmail: ${email}\nPhone / WhatsApp: ${phone || 'Not provided'}\nRoom: ${room}\nSubject: ${subject}\nMessage: ${message}`;
+    window.location.href = 'mailto:support@homelyo.eu?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    banner.style.display = 'block';
+    banner.style.background = 'rgba(0, 217, 165, 0.15)';
+    banner.style.border = '1px solid #00D9A5';
+    banner.style.color = '#00D9A5';
+    banner.textContent = 'Your email app opened with the inquiry filled in — just press Send there.';
 }
 </script>
 
