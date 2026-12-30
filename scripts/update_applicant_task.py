@@ -1,7 +1,8 @@
+import os
 import urllib.request
 import json
 
-TOKEN = 'pk_314452952_6STD829UQJXD0ROPHUVS41YXEPHXUIE2'
+TOKEN = os.environ.get("CLICKUP_API_TOKEN", "")
 HEADERS = {'Authorization': TOKEN, 'Content-Type': 'application/json'}
 
 desc = """### 📋 Homelyo Inbound Booking Request & Tenant Onboarding Dossier
