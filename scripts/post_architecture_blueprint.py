@@ -1,7 +1,8 @@
+import os
 import urllib.request
 import json
 
-TOKEN = "pk_308598557_9CP65EANIWJ0XHF9NUOFGMFUDCAMPPM5"
+TOKEN = os.environ.get("CLICKUP_API_TOKEN", "")
 LIST_ID = "1500350000002188" # Dashboards, Looker & Grafana Hub
 HEADERS = {"Authorization": TOKEN, "Content-Type": "application/json"}
 

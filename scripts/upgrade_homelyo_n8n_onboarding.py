@@ -256,7 +256,7 @@ return [{
                     "parameters": [
                         {
                             "name": "Authorization",
-                            "value": "pk_314452952_6STD829UQJXD0ROPHUVS41YXEPHXUIE2"
+                            "value": os.environ.get("CLICKUP_API_TOKEN", "")
                         },
                         {
                             "name": "Content-Type",
@@ -286,7 +286,7 @@ return [{
                     "parameters": [
                         {
                             "name": "Authorization",
-                            "value": "pk_314452952_6STD829UQJXD0ROPHUVS41YXEPHXUIE2"
+                            "value": os.environ.get("CLICKUP_API_TOKEN", "")
                         },
                         {
                             "name": "Content-Type",

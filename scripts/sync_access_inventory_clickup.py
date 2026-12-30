@@ -4,10 +4,11 @@ Synchronizes the Table-Style Tenant Access & Resource Inventory across all
 tenant profiles and the Master Inventory task in ClickUp.
 """
 
+import os
 import json
 import urllib.request
 
-TOKEN = "pk_314452952_6STD829UQJXD0ROPHUVS41YXEPHXUIE2"
+TOKEN = os.environ.get("CLICKUP_API_TOKEN", "")
 HEADERS = {"Authorization": TOKEN, "Content-Type": "application/json"}
 LIST_OCCUPANCY = "1500520000038641"
 

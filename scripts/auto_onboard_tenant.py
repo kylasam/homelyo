@@ -23,7 +23,7 @@ MASTER_BI_SPREADSHEET_ID = "1rs5dXTyA6xQSbqVQ_ofyCAv2eFZ83CrN8sAx5qfbsTk"  # Loo
 FILLOUT_SPREADSHEET_ID = "1gcQ4nv-lu8j3Kt3mNoFx11W7jkU0Umu1Ee2C2wM6Nvw"  # Fillout Inquiries Sheet
 SPREADSHEET_ID = MASTER_BI_SPREADSHEET_ID
 
-CLICKUP_TOKEN = "pk_314452952_6STD829UQJXD0ROPHUVS41YXEPHXUIE2"
+CLICKUP_TOKEN = os.environ.get("CLICKUP_API_TOKEN", "")
 CLICKUP_HEADERS = {"Authorization": CLICKUP_TOKEN, "Content-Type": "application/json"}
 LIST_TENANTS = "1500520000038641"  # Tenants & Room Occupancy (Homelyo Workspace)
 LIST_INQUIRIES = "1500520000038640"  # Booking Requests & Tenant Inquiries (Homelyo Workspace)
